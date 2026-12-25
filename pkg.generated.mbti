@@ -1,0 +1,35 @@
+// Generated file, DON'T EDIT IT
+package "trajquality/trajectory"
+
+// Values
+pub fn analyze(Array[Sample], Double) -> Result[Summary, String]
+
+// Errors
+
+// Types and methods
+pub(all) struct Sample {
+  t : Double
+  x : Double
+  y : Double
+  heading : Double
+}
+
+pub struct Summary {
+  duration_s : Double
+  path_length_m : Double
+  mean_speed_mps : Double
+  forward_progress_m : Double
+  terminal_cross_track_m : Double
+  mean_signed_cross_track_m : Double
+  rms_cross_track_m : Double
+  max_abs_cross_track_m : Double
+  terminal_heading_error_rad : Double
+  mean_abs_heading_error_rad : Double
+  total_abs_turn_rad : Double
+  reverse_distance_m : Double
+  stall_fraction : Double
+}
+
+// Type aliases
+
+// Traits
